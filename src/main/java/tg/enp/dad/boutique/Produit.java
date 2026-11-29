@@ -103,7 +103,6 @@ public class Produit implements Serializable{
         final Produit other = (Produit) obj;
         return Objects.equals(this.id, other.id);
     }
-
     @Override
     public String toString() {
         return "Produit{" + "id=" + id + ", libelle=" + libelle + ", prixUnitaire=" + prixUnitaire + ", datePeremption=" + datePeremption + ", categorie=" + categorie + '}';

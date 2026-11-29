@@ -49,7 +49,7 @@ public class ProduitService {
     
     public Produit trouver(long id){
         for(Produit p : this.liste){
-            if(id == p.getId()){
+            if( p.getId() == id){
                 return p;
             }
         }
