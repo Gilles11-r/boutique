@@ -55,17 +55,16 @@ public class ProduitAcheterService {
     }
     
     public ProduitAchete trouver(long idProduit, long idAchat) {
-        ProduitAchete produitAchete = new ProduitAchete();
         try {
             for (ProduitAchete p : listesProduitAchetes) {
                 if (p.getProduit().getId() == idProduit && p.getAchat().getId() == idAchat) {
-                    produitAchete = p;
+                    return p;
                 }
             }
         } catch(Exception ex) {
             System.out.println("ProduitAchete non trouvé");
         }
-        return produitAchete;
+        return null;
     }
     
     public void supprimer(long idProduit, long idAchat) {

@@ -57,17 +57,16 @@ public class CategorieService {
     }
     
     public Categorie trouver(Integer id) {
-        Categorie categorie = new Categorie();
         try {
             for (Categorie c : listesCategories) {
                 if (Objects.equals(c.getId(), id)) {
-                    categorie = c;
+                    return c;
                 }
             }
         } catch(Exception ex) {
             System.out.println("Categorie non trouvé");
         }
-        return categorie;
+        return null;
     }
     
     public void supprimer(Integer id) {

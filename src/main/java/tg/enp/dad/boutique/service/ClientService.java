@@ -55,17 +55,16 @@ public class ClientService {
     }
     
     public Client trouver(long id) {
-        Client client = new Client();
         try {
             for (Client cl : listesClients) {
                 if (cl.getId() == id) {
-                    client = cl;
+                    return cl;
                 }
             }
         } catch(Exception ex) {
             System.out.println("Client non trouvé");
         }
-        return client;
+        return null;
     }
     
     public void supprimer(long id) {

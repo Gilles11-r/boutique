@@ -58,17 +58,16 @@ public class EmployeService {
     }
     
     public Employe trouver(long id) {
-        Employe employe = new Employe();
         try {
             for (Employe em : listesEmployes) {
                 if (em.getId() == id) {
-                    employe = em;
+                    return em;
                 }
             }
         } catch(Exception ex) {
             System.out.println("Employe non trouvé");
         }
-        return employe;
+        return null;
     }
     
     public void supprimer(long id) {

@@ -4,6 +4,9 @@
  */
 package tg.enp.dad.boutique;
 
+import jakarta.xml.bind.annotation.XmlAccessType;
+import jakarta.xml.bind.annotation.XmlAccessorType;
+import jakarta.xml.bind.annotation.XmlRootElement;
 import java.io.Serializable;
 import java.util.Objects;
 
@@ -11,6 +14,8 @@ import java.util.Objects;
  *
  * @author USER
  */
+@XmlRootElement
+@XmlAccessorType(XmlAccessType.FIELD)
 public class Categorie implements Serializable{
     private static final long serialVersionUID = 1L;
     private Integer id;

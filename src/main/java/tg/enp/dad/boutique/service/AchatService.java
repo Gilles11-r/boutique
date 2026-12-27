@@ -62,17 +62,16 @@ public class AchatService {
     }
     
     public Achat trouver(long id) {
-        Achat achat = new Achat();
         try {
             for (Achat ac : listesAchats) {
                 if (ac.getId() == id) {
-                    achat = ac;
+                    return ac;
                 }
             }
         } catch(Exception ex) {
             System.out.println("Achat non trouvé");
         }
-        return achat;
+        return null;
     }
     
     public void supprimer(long id) {
